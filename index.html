@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kitty Executor — Free Roblox Luau Executor</title>
   <meta name="description"
-    content="Kitty Executor v1.1.13 — Free Windows Roblox Luau executor with multi-client attach, in-game ImGui overlay, 14+ themes, built-in terminal, and MCP Bridge. No keys, no paywalls." />
+    content="Kitty Executor v1.2.0 — Free Windows Roblox Luau executor featuring the Roblox Account Manager, Multi-Instance support, Auto-Attach, built-in FPS Unlocker, full Streamer Mode, 14+ themes, and MCP Bridge. No keys, no paywalls." />
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath d='M18 18 L48 34 L22 58 Z' fill='%23d98200'/%3E%3Cpath d='M110 18 L80 34 L106 58 Z' fill='%23d98200'/%3E%3Ccircle cx='64' cy='68' r='44' fill='%23ffb428'/%3E%3Ccircle cx='48' cy='62' r='6.5' fill='%2311111b'/%3E%3Ccircle cx='80' cy='62' r='6.5' fill='%2311111b'/%3E%3Cellipse cx='64' cy='72' rx='6.5' ry='4.5' fill='%23c93b3b'/%3E%3Cpath d='M51 79 Q57.5 87 64 79 Q70.5 87 77 79' fill='none' stroke='%2311111b' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M34 99 Q64 114 94 99' fill='none' stroke='%23c93b3b' stroke-width='10' stroke-linecap='round'/%3E%3Ccircle cx='64' cy='107' r='9' fill='%23ff7b00'/%3E%3C/svg%3E" />
   <style>
@@ -1120,7 +1120,7 @@
           <circle cx="64" cy="107" r="9" fill="#ff7b00" />
         </svg>
         <span>Kitty</span>
-        <span class="ver-pill" id="nav-ver">v1.1.13</span>
+        <span class="ver-pill" id="nav-ver">v1.2.0</span>
       </a>
 
       <div class="nav-right">
@@ -1159,13 +1159,13 @@
     <header>
       <div class="badge">
         <span class="pulse" id="badge-pulse"></span>
-        <span>Kitty Executor <span id="badge-ver">v1.1.13</span> · <b id="status-badge">online</b></span>
+        <span>Kitty Executor <span id="badge-ver">v1.2.0</span> · <b id="status-badge">online</b></span>
       </div>
 
       <h1>Fast, clean Luau execution<br /><span class="grad">with zero keys or paywalls.</span></h1>
       <p class="sub">
-        <strong>Kitty Executor</strong> is a native Windows WPF executor built for speed, multi-client control, custom
-        theming, and AI-assisted scripting via its built-in <strong>MCP Bridge</strong>.
+        <strong>Kitty Executor</strong> is a native Windows WPF executor built for speed, multi-instance &amp; account
+        control, built-in FPS unlocking, custom theming, and AI-assisted scripting via its <strong>MCP Bridge</strong>.
       </p>
 
       <div class="hero-cta">
@@ -1207,7 +1207,7 @@
               <ellipse cx="64" cy="72" rx="6.5" ry="4.5" fill="#c93b3b" />
             </svg>
             <span>Kitty</span>
-            <span class="ver" id="mock-ver">v1.1.13</span>
+            <span class="ver" id="mock-ver">v1.2.0</span>
           </div>
           <div style="width:44px"></div>
         </div>
@@ -1272,14 +1272,14 @@
       <!-- Live Status Card -->
       <div class="status-card" id="status">
         <div class="status-head mono">
-          <span>kitty-term <span id="status-ver">v1.1.13</span> — status</span>
+          <span>kitty-term <span id="status-ver">v1.2.0</span> — status</span>
           <span class="dot-live"><span class="pulse"></span><span id="status-word">ONLINE</span></span>
         </div>
         <div class="status-grid mono">
           <div class="stat">
             <div class="k">executor</div>
             <div class="v ok" id="st-online">online</div>
-            <div class="note">emulator fixes applied in v1.1.13</div>
+            <div class="note">big release v1.2.0 · multi-instance + fps unlocker</div>
           </div>
           <div class="stat">
             <div class="k">sUNC / UNC</div>
@@ -1355,42 +1355,69 @@
           <div class="ico"><svg viewBox="0 0 24 24">
               <path d="M16 3h5v5M8 21H3v-5M21 3l-7 7M3 21l7-7" />
             </svg></div>
-          <h3>Multi-PID Client Control</h3>
-          <p>Pick a specific Roblox PID from the status pill menu, run AutoExec, detach cleanly, or terminate clients in
-            one click.</p>
+          <h3>Multi-Instance &amp; Multi-PID</h3>
+          <p>Run multiple Roblox windows and accounts simultaneously with automatic singleton lock release, plus per-PID
+            Auto-Attach, Detach, and execution targeting.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg></div>
+          <h3>Roblox Account Manager</h3>
+          <p>DPAPI-encrypted token vault with live game launcher, Place/JobID quick join, in-game Teleport, Friend Chat,
+            Classic PMs, Groups &amp; Profile Overview.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg></div>
+          <h3>FPS Unlocker &amp; Streamer Mode</h3>
+          <p>Built-in FPS unlocker (Unlimited or 30–360 FPS via <code>setfpscap</code>) auto-applied on attach, alongside
+            full-app Streamer Mode blurring IDs, usernames &amp; Robux.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg></div>
+          <h3>Smart Auto-Attach</h3>
+          <p>Watches for ready Roblox game windows, handles multi-client attach automatically with retry &amp; backoff,
+            and respects manual detaches cleanly.</p>
         </div>
       </div>
     </section>
 
     <!-- ============ CHANGELOG ============ -->
     <section id="changelog">
-      <h2 class="sec-title">What's new in <span id="cl-ver">v1.1.13</span></h2>
-      <p class="sec-sub">Latest executor, MCP, performance, and installer improvements.</p>
+      <h2 class="sec-title">What's new in <span id="cl-ver">v1.2.0</span></h2>
+      <p class="sec-sub">This is a big, big release — Account Manager, Multi-Instance, Auto-Attach, FPS Unlocker, Full Streamer Mode &amp; stability upgrades.</p>
 
       <div class="changelog-card">
         <div class="cl-head">
           <div class="cl-title">
-            <span>Kitty Executor v1.1.13</span>
-            <span class="ver-pill">Latest</span>
+            <span>Kitty Executor v1.2.0 — Major Release</span>
+            <span class="ver-pill">Big Release</span>
           </div>
-          <span class="cl-date">December 6, 2026</span>
+          <span class="cl-date">December 7, 2026</span>
         </div>
         <ul class="cl-list">
-          <li><strong>Module &amp; Emulator Fixes:</strong> Updated executor module and fixed emulator errors (sUNC
-            score dropped to 96% due to an update from sUNC).</li>
-          <li><strong>MCP Bridge &amp; Settings Controls:</strong> Added local Streamable HTTP MCP server (23 tools +
-            all terminal commands) with live on/off toggle, port setting, normal-tool vs. command toggles, and
-            allowlist/blocklist command permissions.</li>
-          <li><strong>Workbench Console &amp; Tab Fixes:</strong> Fixed Console tab switching (<strong>All / Roblox /
-              System / MCP</strong>), added console log search and Follow auto-scroll, and synced Explorer Open Tabs.
+          <li><strong>Full Roblox Account Manager:</strong> Encrypted <code>.ROBLOSECURITY</code> token vault, recent &amp;
+            searchable games, direct Place/JobID launching &amp; in-game Teleport, modern Friend Chat
+            (<code>platform-chat-api v1</code>), Classic PMs, Groups/Wall, Live Friends Presence &amp; Profile Overview.
           </li>
-          <li><strong>Themes &amp; Seasonal Polish:</strong> Redesigned the <strong>Christmas</strong> theme, added a
-            new <strong>Winter</strong> theme, and added lightweight snowfall.</li>
-          <li><strong>Performance Overhaul:</strong> O(1) caret tracking, debounced line numbers/minimap on large
-            scripts, batched RichTextBox rendering, and process handle cleanup.</li>
-          <li><strong>KittyInstaller Fix:</strong> Fixed Start Menu shortcut creation to use the per-user Programs
-            folder with Windows Search indexing and HKCU registration so Kitty appears immediately in Windows Search.
+          <li><strong>Multi-Instance Support:</strong> Releases <code>ROBLOX_singletonMutex</code> and
+            <code>ROBLOX_singletonEvent</code> kernel locks automatically so multiple accounts and game windows run side
+            by side (toggleable in Account Manager &amp; Settings).</li>
+          <li><strong>Overhauled Auto-Attach:</strong> Ready-window process watcher with automatic retries, background
+            state sync, multi-client detection, and manual-detach awareness.</li>
+          <li><strong>Built-in FPS Unlocker:</strong> Set your framerate target to <strong>Unlimited</strong> or any
+            custom cap (30–360 FPS via <code>setfpscap</code>), automatically applied on attach and live slider changes.
           </li>
+          <li><strong>Comprehensive Streamer Mode:</strong> Blurs User IDs, usernames, avatars, Robux/Pending balances,
+            accounts roster cards, friends, chats, private messages, groups, Job IDs &amp; local user paths.</li>
+          <li><strong>v1.1.14–v1.2.0 Polish &amp; Bug Fixes:</strong> Added RScripts.net v2 API provider + script
+            deletion + font/theme customization; fixed HTTP 503 chat/API errors, friend selection races, false error
+            banners on desktop launches &amp; 1 GiB editor undo memory leaks.</li>
         </ul>
       </div>
     </section>
@@ -1409,14 +1436,16 @@
         <details class="qa">
           <summary>Why does it say 96% sUNC instead of 100%? <span class="chev">+</span></summary>
           <div class="ans">sUNC recently rolled out an update to its test suite, which moved the score to <strong>96%
-              sUNC</strong> (with <strong>98% UNC</strong>). Emulator error fixes are included in v1.1.13.</div>
+              sUNC</strong> (with <strong>98% UNC</strong>). Emulator error fixes and full v1.2.0 upgrades are included
+            in this release.</div>
         </details>
         <details class="qa">
           <summary>How does the MCP Bridge work? <span class="chev">+</span></summary>
           <div class="ans">Kitty runs a local MCP server on <code>http://127.0.0.1:28432/mcp</code> so tools like
             <strong>Claude CLI</strong>, <strong>Codex</strong>, <strong>Antigravity IDE</strong>, and <strong>VS
               Code</strong> can read/write script tabs, inspect console logs, or run allowed commands. You can disable
-            it or restrict commands anytime in <strong>Settings &gt; MCP Bridge</strong>.</div>
+            it or restrict commands anytime in <strong>Settings &gt; MCP Bridge</strong>.
+          </div>
         </details>
         <details class="qa">
           <summary>Why didn't Kitty show up in Windows Search on older builds? <span class="chev">+</span></summary>
@@ -1469,7 +1498,7 @@
 
     // Interactive preview editor tabs
     const PREVIEW_TABS = {
-      main: `-- [[ Kitty Executor v1.1.13 ]]\nlocal Players = game:GetService("Players")\nlocal lp = Players.LocalPlayer\n\nprint("Attached to " .. lp.Name .. " | 96% sUNC ready")`,
+      main: `-- [[ Kitty Executor v1.2.0 ]]\nlocal Players = game:GetService("Players")\nlocal lp = Players.LocalPlayer\n\nprint("Attached to " .. lp.Name .. " | 96% sUNC ready")`,
       esp: `-- Quick Workspace Diagnostic\nfor _, p in ipairs(game:GetService("Players"):GetPlayers()) do\n    print(string.format("[player] %s (%d)", p.Name, p.UserId))\nend\n-- Edit directly or via MCP Bridge`
     };
     function renderPreviewCode(key) {
@@ -1492,7 +1521,7 @@
 
     // Interactive console tab switcher preview
     const CONSOLE_LOGS = [
-      { src: "system", cls: "log-ok", text: "[ok] executor module initialized — Kitty v1.1.13" },
+      { src: "system", cls: "log-ok", text: "[ok] executor module initialized — Kitty v1.2.0" },
       { src: "mcp", cls: "log-mcp", text: "[mcp] Listening on http://127.0.0.1:28432/mcp (23 tools)" },
       { src: "roblox", cls: "log-rblx", text: "[rblx] Attached to LocalPlayer | 96% sUNC active" },
       { src: "mcp", cls: "log-mcp", text: "[mcp] tools/call -> kitty_get_console (source=all)" }
